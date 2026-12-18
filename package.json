@@ -1,0 +1,14 @@
+{
+  "name": "codearena-explainer",
+  "version": "1.0.0",
+  "description": "Beginner-friendly AI-powered code explainer, error analyzer, learning roadmap, and 400-problem practice platform across 8 languages.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/validateProblems.js",
+    "smoke": "node scripts/smokeTest.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
