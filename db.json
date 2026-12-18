@@ -1,0 +1,41 @@
+{
+  "profiles": {
+    "smoke_tester": {
+      "handle": "smoke_tester",
+      "elo": 1203,
+      "solvedIds": [
+        "python-01"
+      ],
+      "createdAt": 1797598125694
+    }
+  },
+  "submissions": [
+    {
+      "id": "sub-1797598125694",
+      "handle": "smoke_tester",
+      "problemId": "python-01",
+      "lang": "python",
+      "verdict": "Accepted",
+      "passed": 3,
+      "total": 3,
+      "totalMs": 466,
+      "time": 1797598125694
+    }
+  ],
+  "discussions": {
+    "python-01": [
+      {
+        "id": "d1",
+        "u": "asha_dev",
+        "t": "Remember split() turns stdin into a list of strings, so cast with int() before adding.",
+        "votes": 4,
+        "spoiler": false,
+        "time": "2h ago"
+      }
+    ]
+  },
+  "votes": {},
+  "reports": [],
+  "customProblems": [],
+  "roadmapProgress": {}
+}
